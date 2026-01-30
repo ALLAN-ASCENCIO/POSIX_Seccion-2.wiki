@@ -39,4 +39,5 @@ Sistema de Archivos y E/S: Definición de la estructura, permisos, y acceso a ar
 Comunicaciones y Sincronización: Elementos para la comunicación entre procesos (IPC) como señales, semáforos, paso de mensajes y memoria compartida.
 Intérprete de Comandos (Shell): El estándar especifica el comportamiento del shell (sh) y las utilidades comunes de la línea de comandos (ls, grep, awk).
 Funciones de Tiempo Real (POSIX.1b): Extensiones que permiten planificación de prioridad, temporizadores de alta resolución y E/S síncrona/asíncrona. 
+
 El objetivo fundamental de estos elementos es la consistencia y portabilidad, permitiendo que programas escritos para un sistema POSIX se ejecuten en otros sin cambios significativos.
